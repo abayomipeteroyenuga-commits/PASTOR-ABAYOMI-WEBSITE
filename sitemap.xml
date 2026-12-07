@@ -1,1 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://pastorabayomibiblestorykids.org/</loc></url><url><loc>https://pastorabayomibiblestorykids.org/about.html</loc></url><url><loc>https://pastorabayomibiblestorykids.org/vision-journey.html</loc></url><url><loc>https://pastorabayomibiblestorykids.org/our-world.html</loc></url><url><loc>https://pastorabayomibiblestorykids.org/watch.html</loc></url><url><loc>https://pastorabayomibiblestorykids.org/resources.html</loc></url><url><loc>https://pastorabayomibiblestorykids.org/news-events.html</loc></url><url><loc>https://pastorabayomibiblestorykids.org/contact.html</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://www.pastorabayomibiblestorykids.org/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/about</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/vision-journey</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/our-world</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/watch</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/resources</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/news-events</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://www.pastorabayomibiblestorykids.org/contact</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>
