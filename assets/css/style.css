@@ -75,3 +75,13 @@ body{font-size:15px;line-height:1.58}.container{width:min(1160px,91%)}
 @media(min-width:1051px){.mobile-menu{display:none!important}}
 @media(max-width:650px){.header{padding:8px 0}.brand img{width:44px;height:44px}.brand span{font-size:.74rem}.hero{padding-top:108px}.hero-art img{width:min(430px,100%);border-radius:24px;padding:12px}.mobile-menu{inset:68px 0 auto;max-height:calc(100dvh - 68px)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* v1.5 hero artifact cleanup and final responsive safeguards */
+.hero,.hero-grid,.hero-art{clip-path:none!important;mask:none!important}
+.hero::before,.hero::after,.hero-art::before,.hero-art::after{content:none!important;display:none!important}
+.hero-art{isolation:isolate;overflow:visible!important;background:transparent!important}
+.hero-art img{clip-path:none!important;mask:none!important;transform:none!important;shape-outside:none!important;object-fit:contain!important;background:#fff!important;display:block!important;max-width:100%;height:auto}
+@media(min-width:1051px){.nav{flex-wrap:nowrap}.links{flex-wrap:nowrap}.menu-toggle{display:none!important}.mobile-menu{display:none!important}}
+@media(max-width:1050px){.nav{justify-content:space-between}.menu-toggle{flex:0 0 46px}.mobile-menu.open{display:block!important}.mobile-menu{inset:76px 0 auto;max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:650px){.mobile-menu{inset:68px 0 auto;max-height:calc(100dvh - 68px)}.hero-art img{width:min(430px,100%);margin-inline:auto}}
