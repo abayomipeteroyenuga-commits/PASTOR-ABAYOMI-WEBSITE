@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://pastorabayomibiblestorykids.org/sitemap.xml
+
+Sitemap: https://www.pastorabayomibiblestorykids.org/sitemap.xml
