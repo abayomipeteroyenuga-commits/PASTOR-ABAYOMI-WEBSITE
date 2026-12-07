@@ -140,7 +140,7 @@ main{background:var(--page-cream)}
   color:#665333!important;
 }
 .btn.ghost{background:#fffdf8!important;border-color:#ded3c0!important;color:#34445b!important}
-.links .nav-link,.links>a[data-donate){
+.links .nav-link,.links>a[data-donate]{
   background:#f8f3e9!important;
   border-color:#e5dac8!important;
   color:#38465b!important;
